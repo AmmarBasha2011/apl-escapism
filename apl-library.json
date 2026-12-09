@@ -1,20 +1,20 @@
 {
-  "name": "escapism",
-  "package": "escapism",
-  "version": "1.0.0",
-  "title": "مكتبة escapism — مكتبة escapism للغة APL للغة APL",
-  "description": "مكتبة escapism للغة APL. كلمات عربية للغة APL تلف حزمة escapism.",
-  "entry": "escapism_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "escapism"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "escapism"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-escapism"
+ "name": "escapism",
+ "package": "escapism",
+ "version": "1.0.0",
+ "title": "مكتبة escapism للغة APL",
+ "description": "مكتبة escapism للغة APL. كلمات عربية للغة APL تلف حزمة escapism.",
+ "entry": "escapism_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "escapism"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "escapism"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-escapism"
 }
