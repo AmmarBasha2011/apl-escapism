@@ -3,7 +3,7 @@
  "package": "escapism",
  "version": "1.0.0",
  "title": "مكتبة escapism للغة APL",
- "description": "مكتبة escapism للغة APL. كلمات عربية للغة APL تلف حزمة escapism.",
+ "description": "تحويل النصوص إلى صيغ آمنة بأسماء عربية: الشرطات الآمنة والمتعددة والتحقق منها.",
  "entry": "escapism_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
